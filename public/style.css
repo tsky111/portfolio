@@ -463,67 +463,6 @@ body {
     transform: translateY(-2px);
 }
 
-/* ========================================
-   12. 游戏推荐 —— 鲜艳活泼风格
-   ======================================== */
-.game-section {
-    background: linear-gradient(135deg, #1a1a2e 0%, #162447 50%, #1a1a2e 100%);
-    text-align: center;
-}
-
-.game-section h2 {
-    font-size: 2.2rem;
-    margin-bottom: 0.5rem;
-}
-
-/* 内容容器 */
-.game-content {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    margin-top: 1rem;
-}
-
-/* 游戏按钮 —— 鲜艳渐变 + 脉冲动画 */
-.game-btn {
-    background: linear-gradient(135deg, #ff6b35, #f7931e, #ff6b35);
-    background-size: 200% 200%;
-    color: #fff;
-    padding: 0.9rem 2.2rem;
-    font-size: 1.2rem;
-    font-weight: bold;
-    border-radius: 50px;
-    text-decoration: none;
-    box-shadow: 0 4px 20px rgba(255, 107, 53, 0.4);
-    animation: pulse-btn 2s ease-in-out infinite;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.game-btn:hover {
-    transform: scale(1.08);
-    box-shadow: 0 6px 30px rgba(255, 107, 53, 0.6);
-    color: #fff;
-    background-color: transparent;
-}
-
-/* 按钮脉冲动画 */
-@keyframes pulse-btn {
-    0%, 100% {
-        box-shadow: 0 4px 20px rgba(255, 107, 53, 0.4);
-    }
-    50% {
-        box-shadow: 0 4px 35px rgba(255, 107, 53, 0.75);
-    }
-}
-
-/* 按钮旁说明文字 */
-.game-hint {
-    color: var(--text-muted);
-    font-size: 1.1rem;
-    margin: 0;
-}
 
 /* ========================================
    13. 联系方式
@@ -686,11 +625,6 @@ body {
     nav {
         flex-direction: column;
         gap: 10px;
-    }
-
-    .game-content {
-        flex-direction: column;
-        gap: 1rem;
     }
 }
 
