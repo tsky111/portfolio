@@ -516,6 +516,21 @@ body {
     color: var(--text-muted);
 }
 
+/* 联系方式里的链接：金色 + 细下划线，可点击 */
+.contact-item a {
+    color: var(--accent-color);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(201, 160, 80, 0.35);
+    transition: color var(--transition-speed) ease,
+                border-color var(--transition-speed) ease;
+    word-break: break-all;
+}
+
+.contact-item a:hover {
+    color: #d4b05a;
+    border-bottom-color: #d4b05a;
+}
+
 /* ========================================
    14. 页脚
    ======================================== */
