@@ -248,9 +248,60 @@ body {
 }
 
 /* ========================================
-   8. 关于我 —— 卡片式居中布局
-   注：该板块已从首页移除（自我介绍并入 Hero），
-   样式保留，日后加个人介绍或博客入口时可直接复用。
+   8. 个人介绍 —— 三栏并列
+   每栏只讲一件可验证的事：基础 / 实践 / 方向
+   ======================================== */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    max-width: 1080px;
+    margin: 2rem auto 0;
+}
+
+.about-block {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    padding: 1.8rem 1.6rem;
+    border-left: 3px solid var(--secondary-color);
+    box-shadow: var(--card-shadow);
+    transition: transform var(--transition-speed) ease,
+                border-color var(--transition-speed) ease;
+}
+
+/* 悬停时左线点亮为金色，暗示"这一栏是重点" */
+.about-block:hover {
+    transform: translateY(-4px);
+    border-left-color: var(--accent-color);
+}
+
+/* 编号：与「踩坑记录」的 01–05 用同一套视觉语言 */
+.ab-num {
+    display: block;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    color: var(--accent-color);
+    opacity: 0.75;
+    margin-bottom: 0.45rem;
+}
+
+.about-block h3 {
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.7rem;
+}
+
+.about-block p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.9;
+}
+
+/* ========================================
+   8.1 备用：单卡片式自我介绍（当前未使用）
+   日后做个人博客或需要大段自述时可直接复用
    ======================================== */
 .about-content {
     max-width: 700px;
