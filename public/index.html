@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的C++作品集 | tsky.site</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 可选：引入图标库，丰富视觉 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo"><i class="fas fa-code"></i> 我的C++作品集</h1>
+            <ul class="nav-links">
+                <li><a href="#about"><i class="fas fa-user"></i> 关于我</a></li>
+                <li><a href="#projects"><i class="fas fa-laptop-code"></i> 我的项目</a></li>
+                <li><a href="#agent"><i class="fas fa-robot"></i> AI 项目</a></li>
+                <li><a href="#skills"><i class="fas fa-tools"></i> 技能栈</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> 联系方式</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 首页横幅（新增，更有视觉冲击） -->
+    <header class="hero">
+        <div class="container">
+            <h2>专注 C++ 开发，打造有趣的程序</h2>
+            <p>2D 游戏开发 | 桌面应用 | 算法实现</p>
+            <a href="#projects" class="btn hero-btn">查看我的项目</a>
+        </div>
+    </header>
+
+    <!-- 关于我 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2><i class="fas fa-user-circle"></i> 关于我</h2>
+            <div class="about-content">
+                <p>哈哈哈哈，恭喜你看到我的第一个页面网址之作。</p>
+                <p>本人是一个懒人，这是探索世界程序的第一个脚步。</p>
+          
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能栈（新增，清晰展示能力） -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2><i class="fas fa-cogs"></i> 技术栈</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>编程语言</h3>
+                    <p>C++ (C++11/17)、C、Python</p>
+                </div>
+                <div class="skill-card">
+                    <h3>AI / Agent</h3>
+                    <p>LLM API 调用、ReAct 循环、Prompt 工程、工具调用、多轮上下文管理</p>
+                    <p class="skill-learning">在学：RAG 检索增强、Agent 评测、Function Calling</p>
+                </div>
+                <div class="skill-card">
+                    <h3>框架/库</h3>
+                    <p>SFML (2D 游戏)、Qt (桌面应用)、STL 标准库、openai SDK</p>
+                </div>
+                <div class="skill-card">
+                    <h3>交付与工程化</h3>
+                    <p>HTTP 代理接口设计、环境变量与密钥管理、性能实测定位瓶颈、平台约束下的架构改造</p>
+                    <p class="skill-learning">在学：可观测性、延迟与成本优化、CI/CD</p>
+                </div>
+                <div class="skill-card">
+                    <h3>开发工具</h3>
+                    <p>Visual Studio、CLion、Git、CMake、VS Code</p>
+                </div>
+                <div class="skill-card">
+                    <h3>其他能力</h3>
+                    <p>数据结构与算法、面向对象设计、技术方案写作（踩坑记录 / 交付说明）</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2><i class="fas fa-project-diagram"></i> 我的项目</h2>
+            <div class="projects-grid projects-grid-single">
+                <div class="project-card project-card-featured">
+                    <div class="project-img project-img-term">
+                        <div class="term-mini">
+                            <span class="tm-line tm-q">&gt; 北京今天天气怎么样，推荐个景点</span>
+                            <span class="tm-line tm-t">Thought: 需要先查实时天气</span>
+                            <span class="tm-line tm-a">Action: get_weather(beijing)</span>
+                            <span class="tm-line tm-o">Observation: 雾霾 7℃</span>
+                            <span class="tm-line tm-a">Action: Finish[推荐室内景点]</span>
+                        </div>
+                    </div>
+                    <h3>AI 智能旅行助手（Agent）</h3>
+                    <p>能查实时天气、联网搜景点的智能体。调哪个工具、调几次、什么时候停，全部由模型在运行时自己决定，没有一行 if-else 写死过顺序。</p>
+                    <p><strong>技术栈：</strong>Python、Node.js、ReAct 循环、DeepSeek API、Netlify Functions</p>
+                    <div class="project-links">
+                        <a href="#agent" class="btn"><i class="fas fa-microchip"></i> 查看技术细节</a>
+                        <a href="#agent" class="btn"><i class="fas fa-bug"></i> 5 个踩坑记录</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Agent 项目 -->
+    <section id="agent" class="section agent-section">
+        <div class="container">
+            <h2><i class="fas fa-robot"></i> AI Agent 实践</h2>
+
+            <!-- 板块导语 -->
+            <div class="agent-intro">
+                <p class="agent-lead">
+                    一个能查实时天气、能搜索景点、会自己决定"下一步先做什么"的智能体。
+                    它和聊天机器人最大的差别是：调哪个工具、调几次、什么时候停下来，
+                    全部由模型在运行时自己决定，没有一行 if-else 规定过顺序。
+                </p>
+                <p>
+                    从 Python 终端版本开始跑通，再改造成网页可用。过程中踩了 5 个真实的坑，
+                    全部记录在下面的折叠面板里；架构还因为平台限制被迫重做了一次。
+                    我把每一步的报错原文和修法都留下了，没有事后美化。
+                </p>
+                <p class="agent-note">
+                    在 AI 辅助下完成。每一层决策我都验证过原理，也都能讲清为什么这么选。
+                </p>
+            </div>
+
+            <!-- 关键数字 -->
+            <div class="agent-metrics">
+                <div class="agent-metric">
+                    <span class="num">10 秒</span>
+                    <span class="label">平台函数硬上限<br>倒逼架构重做</span>
+                </div>
+                <div class="agent-metric">
+                    <span class="num">5 次请求</span>
+                    <span class="label">拆开后单步<br>全部压到 2.6 秒内</span>
+                </div>
+                <div class="agent-metric">
+                    <span class="num">2 个工具</span>
+                    <span class="label">实时天气 + 联网搜索<br>由模型自己挑选</span>
+                </div>
+            </div>
+
+            <!-- 折叠一：技术架构 -->
+            <details class="agent-fold">
+                <summary>技术架构：ReAct 循环是怎么跑起来的</summary>
+                <div class="agent-fold-body">
+                    <h4>核心机制：三步循环</h4>
+                    <p>
+                        模型每一步只输出两行文本：<strong>Thought</strong>（我现在该干什么）和
+                        <strong>Action</strong>（我要调用哪个工具、传什么参数）。
+                        程序用正则把 Action 抠出来，真的去调函数，再把返回值作为
+                        <strong>Observation</strong> 拼回 prompt 里，让模型看下一轮。
+                        模型自己输出 Finish 时，循环结束。
+                    </p>
+                    <p>
+                        下面是我本地运行的实际输出，未做改写（仅调整了换行以便阅读）。
+                    </p>
+
+                    <div class="agent-terminal">
+                        <div class="term-bar">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="term-title">python trip-agent.py &nbsp;|&nbsp; 真实运行日志</span>
+                        </div>
+                        <div class="term-body"><span class="tl t-cmd">请输入你的问题（直接回车退出）：北京今天天气怎么样，推荐一个景点</span><span class="tl t-dim">&nbsp;</span><span class="tl t-dim">--- 循环 1 ---</span><span class="tl t-thought">Thought: 用户想知道北京今天的天气，并希望根据天气推荐一个景</span><span class="tl t-thought">点。我需要先查询北京的实时天气，然后再根据天气情况获取景点</span><span class="tl t-thought">推荐。</span><span class="tl t-action">Action: get_weather(city="beijing")</span><span class="tl t-obs">Observation: beijing当前天气：Smoky haze，气温7摄氏度</span><span class="tl t-dim">&nbsp;</span><span class="tl t-dim">--- 循环 2 ---</span><span class="tl t-thought">Thought: 已获取北京天气为雾霾（Smoky haze），气温7摄氏度。接</span><span class="tl t-thought">下来需要根据城市和天气情况获取景点推荐。</span><span class="tl t-action">Action: get_attraction(city="beijing", weather="Smoky haze")</span><span class="tl t-obs">Observation: When visiting Beijing under "smoky haze" conditions,</span><span class="tl t-obs">the sources recommend staying indoors to reduce exposure...</span><span class="tl t-dim">（搜索结果原文为英文，此处截取首句，实际返回约 3 段）</span><span class="tl t-dim">&nbsp;</span><span class="tl t-dim">--- 循环 3 ---</span><span class="tl t-thought">Thought: 已经获取北京实时天气和适合该天气的景点推荐，可以给</span><span class="tl t-thought">用户最终答复。</span><span class="tl t-action">Action: Finish[北京今天天气为雾霾（Smoky haze），气温约7℃。建</span><span class="tl t-action">议减少户外活动，推荐去室内景点，例如中国国家博物馆、中国美</span><span class="tl t-action">术馆或中国科技馆…]</span><span class="tl t-dim">&nbsp;</span><span class="tl t-dim">--- 任务完成，循环退出（共 3 轮）---</span></div>
+                    </div>
+
+                    <p>
+                        注意第 2 轮的 Action：<code>weather</code> 这个参数值是模型从上一轮
+                        Observation 里读出来的 "Smoky haze"，不是我写死的。这就是"上下文在循环里传递"的样子。
+                    </p>
+
+                    <h4>它为什么算 Agent，不算 workflow</h4>
+                    <p>
+                        判断标准只有一条：<strong>「下一步做什么」是谁决定的？</strong>
+                        如果代码里有 <code>if 天气 == "晴": 推荐公园</code> 这种写死的分支，那就是 workflow；
+                        而这个项目里，先查天气还是先搜景点、要调几次、什么时候停，全都是模型每轮现场判断的。
+                        这条标准是这一类岗位面试的高频问题，我专门查证过才敢写在这里。
+                    </p>
+
+                    <h4>架构被迫重做的那一次</h4>
+                    <p>
+                        第一版把整个循环放在后端，一次请求跑完全程。本地跑没问题，但部署到静态托管平台后必然失败：
+                        它给函数设了 10 秒硬上限，而我实测一轮完整任务要 11 秒。
+                    </p>
+
+                    <div class="agent-compare">
+                        <div class="compare-box">
+                            <span class="cb-title">改造前：一个请求跑完</span>
+                            <ul>
+                                <li>单次请求约 11 秒</li>
+                                <li>超过平台 10 秒上限</li>
+                                <li>结果必然 502 失败</li>
+                                <li>用户全程只能看转圈</li>
+                            </ul>
+                        </div>
+                        <div class="compare-box after">
+                            <span class="cb-title">改造后：循环搬到前端</span>
+                            <ul>
+                                <li>拆成两个无状态代理接口</li>
+                                <li>单步最长 2.6 秒</li>
+                                <li>永不触发超时</li>
+                                <li>每一步实时显示在页面上</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <p>
+                        改造前我先量了三个外部服务的真实延迟，而不是凭感觉猜：
+                        DeepSeek 0.85 秒、Tavily 2.9 秒、wttr.in 7.2 秒。
+                        瓶颈在天气接口，它一个就占了整条链路的六成时间。
+                        这个数字直接决定了"必须拆"这个结论——如果三个服务都只要 1 秒，那 10 秒上限根本不是问题。
+                    </p>
+                </div>
+            </details>
+
+            <!-- 折叠二：踩坑记录 -->
+            <details class="agent-fold">
+                <summary>踩坑记录：5 个真实故障和它们的修法</summary>
+                <div class="agent-fold-body">
+
+                    <div class="pitfall">
+                        <span class="p-title">01 &nbsp;密钥填错了位置，请求直接被拒</span>
+                        <span class="p-code">Request failed with status 401 Authentication Fails</span>
+                        <p>
+                            现象是配好之后一调就 401。原因很蠢也很典型：我把
+                            <code>tvly-</code> 开头的 Tavily 密钥填进了"大模型 API key"的位置。
+                            这个项目里有<strong>两个完全不同的外部服务</strong>——
+                            大模型用来思考，搜索用来查资料，各有一把钥匙，不能互换。
+                        </p>
+                        <span class="p-fix">
+                            修法：拆成 4 个变量分开放进 .env（模型地址、模型名、模型密钥、搜索密钥），
+                            代码里用 os.getenv 读，并加一行断言在启动时自检。
+                        </span>
+                    </div>
+
+                    <div class="pitfall">
+                        <span class="p-title">02 &nbsp;输入问题后没有反应，只回到输入提示</span>
+                        <span class="p-code">请输入你的问题（直接回车退出）：北京天气怎么样
+用户输入: 北京天气怎么样
+请输入你的问题（直接回车退出）：_</span>
+                        <p>
+                            这是我这辈子印象最深的一个 bug。程序不报错、不崩溃，就是"什么也没发生"。
+                            原因是我为了让它能连续对话，在外面套了一层 <code>while True</code>，
+                            但忘记把下面的 <code>for</code> 主循环也跟着缩进进去。
+                            <strong>死循环永远不会结束，写在它后面的代码一次都不会被执行。</strong>
+                        </p>
+                        <span class="p-fix">
+                            修法：把主循环整段缩进一级，进入 while 的循环体。
+                            教训是——缩进在 Python 里不是排版，是层级本身。
+                        </span>
+                    </div>
+
+                    <div class="pitfall">
+                        <span class="p-title">03 &nbsp;一次任务要 11 秒，慢得不像话</span>
+                        <span class="p-code">wttr.in &nbsp; 7.2s
+Tavily &nbsp;&nbsp;&nbsp; 2.9s
+DeepSeek &nbsp; 0.85s</span>
+                        <p>
+                            我原本以为是模型慢，量完才发现完全猜错了：慢的是那个查天气的免费接口，
+                            它一个就比模型慢 8 倍。这件事让我改掉了一个习惯——
+                            <strong>优化之前必须先有数字</strong>，凭直觉猜瓶颈，十次有九次猜在错的地方。
+                        </p>
+                        <span class="p-fix">
+                            修法：先写脚本量出每个环节的耗时，再决定改哪里。这份数据后来成了架构改造的直接依据。
+                        </span>
+                    </div>
+
+                    <div class="pitfall">
+                        <span class="p-title">04 &nbsp;平台给的硬上限，比代码写得漂不漂亮重要</span>
+                        <span class="p-code">Task timed out after 10.00 seconds
+502 Bad Gateway</span>
+                        <p>
+                            本地跑得好好的，一部署就 502。查了文档才知道，静态托管平台的函数执行时间
+                            有 10 秒硬上限，而我的任务要 11 秒——差那 1 秒，就是能跑和不能跑的区别。
+                        </p>
+                        <span class="p-fix">
+                            修法：不在代码里抠性能，直接改架构——把循环从前端搬到页面里，
+                            后端只留两个无状态代理。单步 2.6 秒，从此不可能超时。
+                            想明白的一件事：<strong>在别人给的环境里做东西，环境约束优先于代码优雅。</strong>
+                        </span>
+                    </div>
+
+                    <div class="pitfall">
+                        <span class="p-title">05 &nbsp;模型不一定守规矩，格式说跑偏就跑偏</span>
+                        <span class="p-code">思考：已经获取北京实时天气为烟霾、气温7摄氏度，并获得了适合
+该天气的景点建议。
+
+行动：完成[北京今天天气：烟霾，气温约7℃。建议减少户外活动...]</span>
+                        <p>
+                            同一个 prompt、同一段代码，前两轮都规规矩矩输出 <code>Thought:</code> 和
+                            <code>Action:</code>，第 3 轮突然整段切成中文关键词「思考：」「行动：完成[]」。
+                            我的解析用的是正则，只认英文冒号后面的字段名，于是当场解析失败、循环卡死。
+                        </p>
+                        <p>
+                            <strong>这不是偶然，是这类系统的结构性脆弱。</strong>
+                            靠自然语言约定格式，模型就有概率不遵守——温度、上下文长度、
+                            甚至上一轮 Observation 的语言，都可能把它带偏。
+                        </p>
+                        <span class="p-fix">
+                            当时的解法靠的是原代码的兜底：解析失败时把「未能解析到 Action 字段，请严格遵循格式」
+                            作为 Observation 塞回 prompt，模型下一轮就自己改回来了。
+                            这也正是 ReAct 要设计成闭环的原因——错误本身就是下一轮的输入。
+                            更根本的解法是改用 Function Calling 或 JSON 输出模式，结构由 API 保证，
+                            而不是靠正则去猜模型说了什么。这一段是我后来查证才补上的认知。
+                        </span>
+                    </div>
+
+                </div>
+            </details>
+
+            <!-- 技术标签 -->
+            <div class="agent-tags">
+                <span class="agent-tag">Python</span>
+                <span class="agent-tag">Node.js</span>
+                <span class="agent-tag">ReAct</span>
+                <span class="agent-tag">Function Calling</span>
+                <span class="agent-tag">DeepSeek API</span>
+                <span class="agent-tag">Tavily Search</span>
+                <span class="agent-tag">环境变量管理</span>
+                <span class="agent-tag">性能实测</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 游戏推荐 -->
+    <section id="games" class="section game-section">
+        <div class="container">
+            <h2>🎮 休息一下</h2>
+            <div class="game-content">
+                <a href="https://www.4399.com" target="_blank" class="btn game-btn">
+                    <i class="fas fa-gamepad"></i> 去 4399 玩小游戏
+                </a>
+                <p class="game-hint">前往 4399 小游戏，放松心情</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2><i class="fas fa-phone-square-alt"></i> 联系方式</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>邮箱：2785615352@qq.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <p>GitHub：https://github.com/yourname</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-code"></i>
+                    <p>个人域名：https://tsky.site</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 我的C++作品集 | 域名：tsky.site</p>
+            <p>Made with <i class="fas fa-heart"></i> by 我</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

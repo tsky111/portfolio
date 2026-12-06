@@ -1,0 +1,25 @@
+# 备份文件（本地留档，不上传）
+*.bak
+backup-*.html
+
+# 环境变量与密钥（永不提交）
+.env
+.env.*
+!.env.example
+
+# 依赖
+node_modules/
+
+# Netlify 本地状态
+.netlify/
+
+# 编辑器与系统垃圾
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志
+*.log
+npm-debug.log*

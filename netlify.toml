@@ -1,0 +1,14 @@
+# Netlify 配置
+# publish：只有 public 目录里的东西会被发布到网上
+# functions：后端函数所在目录
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+# 把 /api/xxx 转发到函数 /.netlify/functions/xxx
+# 这样前端只要请求 /api/agent，将来换后端也不用改前端代码
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
